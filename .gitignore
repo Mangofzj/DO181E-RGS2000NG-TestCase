@@ -1,0 +1,13 @@
+# 白名单机制：默认忽略全部内容
+/*
+
+# 仓库配置文件
+!/.gitignore
+!/README.md
+
+# 仅跟踪以下工程文件
+!/DO181E_RGS-2000NG_测试用例_2.4.2.md
+!/DO181E_RGS-2000NG_测试用例_2.6.md
+!/DO181E_RGS-2000NG_测试用例_2.7.md
+!/images/
+!/images/Figure2-17.jpg
